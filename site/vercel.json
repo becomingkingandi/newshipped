@@ -1,0 +1,20 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/issues/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/topics/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/sponsor/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
